@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "autobuild",
+  "version": "${version}",
+  "name": "AutoBuild",
+  "description": "Tự động xây schematic Litematica: tự xoay hướng, đặt nhanh, dọn block sai, tự đi.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.autobuild.AutoBuildMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "litematica": "*",
+    "baritone": "*"
+  },
+  "authors": [
+    "CongThanh"
+  ]
+}
